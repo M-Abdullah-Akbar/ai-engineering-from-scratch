@@ -41,5 +41,6 @@ Build goal: not sure yet. Decide as the course goes on.
 | Date | Lesson | Quiz | Note |
 |------|--------|------|------|
 | 2026-12-07 | 00/01-dev-environment | 3/3 | Built .venv with uv, installed numpy 2.5.5, predicted dot([1,2,3],[1,2,3])=14 correctly. Intel Mac (x86_64): no CUDA/MPS, PyTorch wheels may be unavailable on Py3.13. |
+| 2026-12-07 | 00/02-git-and-collaboration | 3/3 | Forked to M-Abdullah-Akbar/ai-engineering-from-scratch, works on `my-progress` (origin=fork, upstream=course). Missed: thought .gitignore untracks already-committed files; needs `git rm --cached`. |
 
 ## Review queue
