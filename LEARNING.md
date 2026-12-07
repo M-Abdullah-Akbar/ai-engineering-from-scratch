@@ -42,5 +42,6 @@ Build goal: not sure yet. Decide as the course goes on.
 |------|--------|------|------|
 | 2026-12-07 | 00/01-dev-environment | 3/3 | Built .venv with uv, installed numpy 2.5.5, predicted dot([1,2,3],[1,2,3])=14 correctly. Intel Mac (x86_64): no CUDA/MPS, PyTorch wheels may be unavailable on Py3.13. |
 | 2026-12-07 | 00/02-git-and-collaboration | 3/3 | Forked to M-Abdullah-Akbar/ai-engineering-from-scratch, works on `my-progress` (origin=fork, upstream=course). Missed: thought .gitignore untracks already-committed files; needs `git rm --cached`. |
+| 2026-12-07 | 00/03-gpu-setup-and-cloud | 3/3 | Machine: i7-4770HQ, 16 GB, Iris Pro (no CUDA/MPS); newest Intel-Mac torch is 2.4.1 (Py≤3.12), so GPU work goes to Colab. Benchmarked 5000² matmul: CPU numpy 0.782s, T4 fp32 0.088s (9x), T4 fp16 0.013s (60x). Predicted the Tensor Core jump correctly. |
 
 ## Review queue
