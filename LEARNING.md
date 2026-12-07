@@ -44,5 +44,7 @@ Build goal: not sure yet. Decide as the course goes on.
 | 2026-12-07 | 00/02-git-and-collaboration | 3/3 | Forked to M-Abdullah-Akbar/ai-engineering-from-scratch, works on `my-progress` (origin=fork, upstream=course). Missed: thought .gitignore untracks already-committed files; needs `git rm --cached`. |
 | 2026-12-07 | 00/03-gpu-setup-and-cloud | 3/3 | Machine: i7-4770HQ, 16 GB, Iris Pro (no CUDA/MPS); newest Intel-Mac torch is 2.4.1 (Py≤3.12), so GPU work goes to Colab. Benchmarked 5000² matmul: CPU numpy 0.782s, T4 fp32 0.088s (9x), T4 fp16 0.013s (60x). Predicted the Tensor Core jump correctly. |
 | 2026-12-07 | 00/04-apis-and-keys | 3/3 | Ran fake-key call: 401 authentication_error, predicted auth-before-model-validation. Knew key leaks persist in history, but missed that step 1 is revoking the key. No real API key yet (set up in Phase 11). |
+| 2026-12-07 | 00/05-jupyter-notebooks | 2/3 | Got hidden-state trap (40 vs 20) right. Predicted numpy 100x, measured 10.6x (8.11 ms vs 768 µs). Missed: %timeit = many runs averaged vs %%time = one run; confused %/%% (line/cell magic) with what they measure. |
 
 ## Review queue
+- 00/05-jupyter-notebooks: `%timeit` (many runs, averaged, for microbenchmarks) vs `%%time` (one run, wall time, for training runs).
